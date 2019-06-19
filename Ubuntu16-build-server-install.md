@@ -19,17 +19,18 @@ sudo update-alternatives --config editor
 select “/usr/bin/vim.basic” 
 ```
 
-### change default shell from dash to bash
+### Change default shell from dash to bash
 sudo dpkg-reconfigure dash  
  #Select "no" when you're asked
 
 ### Sudo 免輸入密碼
-sudo visudo
-然后把  %sudo    ALL=(ALL:ALL) ALL  这行注释掉，就是加一个#号在前面
-用这句替代刚刚注释掉的那句
- %sudo ALL=NOPASSWD: ALL
-離開後 再执行以下命令：
- sudo adduser `你的用户名` sudo
+`sudo visudo`
+然后把  
+`%sudo    ALL=(ALL:ALL) ALL`  这行注释掉，就是加一个#号在前面  
+用这句替代刚刚注释掉的那句  
+`%sudo ALL=NOPASSWD: ALL`  
+離開後 再执行以下命令：   
+`sudo adduser ${你的用户名} sudo`  
 
 
 ### Install tool

@@ -23,6 +23,15 @@ select “/usr/bin/vim.basic”
 sudo dpkg-reconfigure dash  
  #Select "no" when you're asked
 
+### Sudo 免輸入密碼
+sudo visudo
+然后把  %sudo    ALL=(ALL:ALL) ALL  这行注释掉，就是加一个#号在前面
+用这句替代刚刚注释掉的那句
+ %sudo ALL=NOPASSWD: ALL
+離開後 再执行以下命令：
+ sudo adduser `你的用户名` sudo
+
+
 ### Install tool
 1. 
    ```

@@ -30,8 +30,9 @@ ExecStart=/tmp/daemon1.sh
 WantedBy=test.target
 ```
 
-## Ref
-IBM OpenBMC Overview](https://developer.ibm.com/linuxonpower/2018/10/26/openbmc-overview/)
+## Ref  
+[openbmc-systemd.md](https://github.com/openbmc/docs/blob/master/openbmc-systemd.md)  
+[IBM OpenBMC Overview](https://developer.ibm.com/linuxonpower/2018/10/26/openbmc-overview/)  
 http://www.jinbuguo.com/systemd/systemd.unit.html   
 https://www.ruanyifeng.com/blog/2016/03/systemd-tutorial-part-two.html  
 [openbmc-systemd](https://github.com/openbmc/docs/blob/master/openbmc-systemd.md)  

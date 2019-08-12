@@ -1,4 +1,4 @@
-Create file /tmp/daemon1.sh
+* Create file /tmp/daemon1.sh
 ```
 #!/bin/sh
 echo "`basename $0` run"
@@ -8,15 +8,46 @@ do
 done
 ```
 
-Create /lib/systemd/system/d1.service
+* Create file /tmp/daemon2.sh
+```
+#!/bin/sh
+echo "`basename $0` run"
+while [ 1 ]
+do
+  sleep 5
+done
+```
+
+* Create /lib/systemd/system/d1.service
 ```
 [Unit]
 Description=Daemon1 test
 
 [Service]
 ExecStart=/tmp/daemon1.sh
+Type=simple
+RemainAfterExit=yes
 ```
 
+* Create /lib/systemd/system/d2.service
+```
+[Unit]
+Description=Daemon2 test
+
+[Service]
+ExecStart=/tmp/daemon2.sh
+Type=simple
+RemainAfterExit=yes
+```
+
+* Create /lib/systemd/system/test.target
+```
+[Unit]
+Description=MyTest target
+Requires=multi-user.target
+```
+
+* Add to test.target.requires
 ```
 mkdir /lib/systemd/system/test.target.requires
 cd /lib/systemd/system/test.target.requires/

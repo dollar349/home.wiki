@@ -24,19 +24,22 @@ done
 Description=Daemon1 test
 
 [Service]
-ExecStart=/tmp/daemon1.sh
 Type=simple
 RemainAfterExit=yes
+TimeoutStartSec=infinity
+ExecStartPre=/bin/sh /tmp/daemon1.sh
+ExecStart=/usr/bin/env true
 ```
 
 * Create /lib/systemd/system/d2.service
 ```
 [Unit]
 Description=Daemon2 test
+Wants=d1.service
+After=d1.service
 
 [Service]
 ExecStart=/tmp/daemon2.sh
-Type=simple
 RemainAfterExit=yes
 ```
 

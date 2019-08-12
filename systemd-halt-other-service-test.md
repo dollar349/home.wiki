@@ -39,7 +39,7 @@ Wants=d1.service
 After=d1.service
 
 [Service]
-ExecStart=/tmp/daemon2.sh
+ExecStart=/bin/sh /tmp/daemon2.sh
 RemainAfterExit=yes
 ```
 

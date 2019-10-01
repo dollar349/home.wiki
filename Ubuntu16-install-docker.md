@@ -16,6 +16,12 @@ sudo chown -R 1000 /var/jenkins_home
 * send the command to docker  
    `docker exec <container> <command>`  
    <container> is your `container id` or `name`
+
+## Run Jenkins
+
+sudo mkdir -p /var/jenkins_home && sudo chmod -R 777 /var/jenkins_home   
+sudo docker run --name myjenkins -p 8080:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home jenkins
+
 ## Reference
 * https://docs.docker.com/install/linux/docker-ce/ubuntu/https://docs.docker.com/install/linux/docker-ce/ubuntu/  
 * https://www.kancloud.cn/csnikey/fepro-guide/773545  

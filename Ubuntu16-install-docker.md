@@ -35,13 +35,13 @@
 ## Run Jenkins
 1. Get Jenkins image
    ```
-   docker pull jenkins
+   docker pull jenkins/jenkins:lts
    ```   
 1. ```
    sudo mkdir -p /var/jenkins_home && sudo chmod -R 777 /var/jenkins_home
    ```    
 1. ```
-   docker run --name myjenkins -p 8080:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home jenkins
+   docker run --name myjenkins --dns=10.146.3.50 --dns=10.146.3.51 --dns=10.20.64.11 --dns-search=int.vertivco.com -p 8087:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home jenkins/jenkins:lts
    ```  
 
 ## Reference

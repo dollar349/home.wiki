@@ -8,19 +8,19 @@
 1. `sudo apt-get update`
 1. Install the latest version of Docker Engine  
    `sudo apt-get install docker-ce docker-ce-cli containerd.io`  
+1. Add user to `docker` group
+   `sudo adduser ${USER_ID} docker`
 
-sudo mkdir -p /var/jenkins_home
-sudo chown -R 1000 /var/jenkins_home
+
 
 ## docker command
 * send the command to docker  
-   `docker exec <container> <command>`  
-   <container> is your `container id` or `name`
+   CMD: `docker exec <container> <command>`   
+   **_container_** is your `container id` or `name`
 
 ## Run Jenkins
-
-sudo mkdir -p /var/jenkins_home && sudo chmod -R 777 /var/jenkins_home   
-sudo docker run --name myjenkins -p 8080:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home jenkins
+1. `sudo mkdir -p /var/jenkins_home && sudo chmod -R 777 /var/jenkins_home`    
+1. `sudo docker run --name myjenkins -p 8080:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home jenkins`  
 
 ## Reference
 * https://docs.docker.com/install/linux/docker-ce/ubuntu/https://docs.docker.com/install/linux/docker-ce/ubuntu/  

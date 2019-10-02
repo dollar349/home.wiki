@@ -33,8 +33,12 @@
    **_container_** is your `container id` or `name`
 
 ## Run Jenkins
+1. Get Jenkins image
+   ```
+   docker pull jenkins
+   ```  
 1. `sudo mkdir -p /var/jenkins_home && sudo chmod -R 777 /var/jenkins_home`    
-1. `sudo docker run --name myjenkins -p 8080:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home jenkins`  
+1. `docker run --name myjenkins -p 8080:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home jenkins`   
 
 ## Reference
 * https://docs.docker.com/install/linux/docker-ce/ubuntu/https://docs.docker.com/install/linux/docker-ce/ubuntu/  

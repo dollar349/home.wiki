@@ -20,7 +20,7 @@
    ```
    sudo apt-get install docker-ce docker-ce-cli containerd.io
    ```  
-1. Add user to `docker` group  
+1. Add user to `docker` group (**need to relogin**)  
    ```
    sudo adduser ${USER_ID} docker
    ```  

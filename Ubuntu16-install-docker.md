@@ -25,7 +25,23 @@
    sudo adduser ${USER_ID} docker
    ```  
 
-
+## Create SSH Keys (for remote build)
+1. Run the bash to your container. for example, my container is `myjenkins`  
+   ```
+   docker exec -ti myjenkins /bin/bash
+   ```
+1. key generate
+   ```
+   ssh-keygen
+   ```
+1. Copy public key to target host
+   for example, my host is `10.162.243.217` user is `dollar`
+   ```
+   ssh-copy-id dollar@10.162.243.217
+   ```
+   will ask you enter dollar's password
+1. detached the container
+   `^P^Q`
 
 ## docker command
 * send the command to docker  

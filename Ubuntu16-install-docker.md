@@ -83,3 +83,5 @@
 * [Docker Container 指令：Docker run & Docker exec](https://www.jinnsblog.com/2018/10/docker-container-command.html)   
 * [Official Jenkins image to use from Docker Hub](https://jenkins.io/blog/2018/12/10/the-official-Docker-image/)  
 * [[Docker] 比較 save, export 對於映象檔操作差異](https://blog.hinablue.me/docker-bi-jiao-save-export-dui-yu-ying-xiang-dang-cao-zuo-chai-yi/)  
+* [How do you attach and detach from Docker's process?](https://stackoverflow.com/questions/19688314/how-do-you-attach-and-detach-from-dockers-process)  
+* [SSH 公開金鑰認證：不用打密碼登入](https://blog.gtwang.org/linux/linux-ssh-public-key-authentication/)  

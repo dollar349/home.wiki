@@ -32,6 +32,23 @@
    CMD: `docker exec <container> <command>`   
    **_container_** is your `container id` or `name`
 
+* Docker commit (container to image)
+  ```
+    docker commit \
+       -a "user name" \
+       -m "message" \
+       <container id or name> \
+       <repository name>:<tag>
+  ```
+* Save an image to a tar-ball
+  ```
+  docker save myjenkins > myjenkins.tar
+  ```
+* Load an image from a tar-ball
+  ```
+  docker load < myjenkins.tar
+  ```
+
 ## Run Jenkins
 1. Get Jenkins image
    ```

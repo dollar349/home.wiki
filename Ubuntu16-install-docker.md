@@ -39,7 +39,7 @@
    ```
    ssh-copy-id dollar@10.162.243.217
    ```
-   will ask you enter dollar's password
+   It will ask you enter user's password
 1. detached the container
    `^P^Q`
 

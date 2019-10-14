@@ -83,7 +83,7 @@
    -p 8087:8080 -p 50000:50000 \
    -v /var/jenkins_home:/var/jenkins_home \
    -e JAVA_OPTS=-Duser.timezone=Asia/Taipei \
-   --user 1000:1000 \
+   --user 1001:1001 \
    jenkins/jenkins:lts
    ```
 

@@ -76,6 +76,16 @@
 1. ```
    docker run --name myjenkins --dns=10.146.3.50 --dns=10.146.3.51 --dns=10.20.64.11 --dns-search=int.vertivco.com -p 8087:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home -e JAVA_OPTS=-Duser.timezone=Asia/Taipei  jenkins/jenkins:lts
    ```  
+   **With user ID**: for example, my UID/GID is 1001/1001  
+   ```
+   docker run --name myjenkins \
+   --dns=10.146.3.50 --dns=10.146.3.51 --dns=10.20.64.11 --dns-search=int.vertivco.com \
+   -p 8087:8080 -p 50000:50000 \
+   -v /var/jenkins_home:/var/jenkins_home \
+   -e JAVA_OPTS=-Duser.timezone=Asia/Taipei \
+   --user 1000:1000 \
+   jenkins/jenkins:lts
+   ```
 
 ## Reference
 * https://docs.docker.com/install/linux/docker-ce/ubuntu/https://docs.docker.com/install/linux/docker-ce/ubuntu/  

@@ -86,6 +86,15 @@
    --user 1001:1001 \
    jenkins/jenkins:lts
    ```
+## Docker Container Auto Start
+* When call docker run add **--restart=always**
+  ```
+  docker run -i -t -d -p 8443:443 --restart=always turnkeylinux/phplist-13.0
+  ```
+* If alredy running 
+  ```
+  docker container update --restart=always <container id or name>
+  ```
 
 ## Reference
 * https://docs.docker.com/install/linux/docker-ce/ubuntu/https://docs.docker.com/install/linux/docker-ce/ubuntu/  

@@ -1,4 +1,4 @@
-## install steps
+## install steps (docker)
 1. ```
    sudo apt-get update
    ```

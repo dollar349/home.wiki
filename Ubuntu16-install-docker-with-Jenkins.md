@@ -1,6 +1,10 @@
 ## install steps (docker)
 Reference : [Get Docker Engine - Community for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)  
 
+1. Remove old versions 
+   ```
+   sudo apt-get remove docker docker-engine docker.io containerd runc
+   ```
 1. ```
    sudo apt-get update
    ```

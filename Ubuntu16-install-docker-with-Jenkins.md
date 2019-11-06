@@ -31,6 +31,28 @@ Reference : [Get Docker Engine - Community for Ubuntu](https://docs.docker.com/i
    sudo adduser ${USER_ID} docker
    ```  
 
+## Run Jenkins
+1. Get Jenkins image
+   ```
+   docker pull jenkins/jenkins:lts
+   ```   
+1. ```
+   sudo mkdir -p /var/jenkins_home && sudo chmod -R 777 /var/jenkins_home
+   ```    
+1. ```
+   docker run --name myjenkins --dns=10.146.3.50 --dns=10.146.3.51 --dns=10.20.64.11 --dns-search=int.vertivco.com -p 8087:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home -e JAVA_OPTS=-Duser.timezone=Asia/Taipei  jenkins/jenkins:lts
+   ```  
+   **With user ID**: for example, my UID/GID is 1001/1001  
+   ```
+   docker run --name myjenkins \
+   --dns=10.146.3.50 --dns=10.146.3.51 --dns=10.20.64.11 --dns-search=int.vertivco.com \
+   -p 8087:8080 -p 50000:50000 \
+   -v /var/jenkins_home:/var/jenkins_home \
+   -e JAVA_OPTS=-Duser.timezone=Asia/Taipei \
+   --user 1001:1001 \
+   jenkins/jenkins:lts
+   ```
+
 ## Create SSH Keys (for remote build)
 1. Run the bash to your container. for example, my container is `myjenkins`  
    ```
@@ -71,27 +93,7 @@ Reference : [Get Docker Engine - Community for Ubuntu](https://docs.docker.com/i
   docker load < myjenkins.tar
   ```
 
-## Run Jenkins
-1. Get Jenkins image
-   ```
-   docker pull jenkins/jenkins:lts
-   ```   
-1. ```
-   sudo mkdir -p /var/jenkins_home && sudo chmod -R 777 /var/jenkins_home
-   ```    
-1. ```
-   docker run --name myjenkins --dns=10.146.3.50 --dns=10.146.3.51 --dns=10.20.64.11 --dns-search=int.vertivco.com -p 8087:8080 -p 50000:50000 -v /var/jenkins_home:/var/jenkins_home -e JAVA_OPTS=-Duser.timezone=Asia/Taipei  jenkins/jenkins:lts
-   ```  
-   **With user ID**: for example, my UID/GID is 1001/1001  
-   ```
-   docker run --name myjenkins \
-   --dns=10.146.3.50 --dns=10.146.3.51 --dns=10.20.64.11 --dns-search=int.vertivco.com \
-   -p 8087:8080 -p 50000:50000 \
-   -v /var/jenkins_home:/var/jenkins_home \
-   -e JAVA_OPTS=-Duser.timezone=Asia/Taipei \
-   --user 1001:1001 \
-   jenkins/jenkins:lts
-   ```
+
 ## Docker Container Auto Start
 * When call docker run add **--restart=always**
   ```

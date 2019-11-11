@@ -25,11 +25,21 @@ Reference : [Get Docker Engine - Community for Ubuntu](https://docs.docker.com/i
 1. Install the latest version of Docker Engine  
    ```
    sudo apt-get install docker-ce docker-ce-cli containerd.io
-   ```  
+   ``` 
+  
 1. Add user to `docker` group (**need to relogin**)  
    ```
    sudo adduser ${USER_ID} docker
    ```  
+1. DNS update
+   ```
+   $ nmcli dev show | grep 'IP4.DNS'
+   IP4.DNS[1]:                             10.0.0.2
+   $ sudo vi /etc/docker/daemon.json
+   {
+       "dns": ["10.0.0.2"]
+   }
+   ```
 
 ## Run Jenkins
 1. Get Jenkins image

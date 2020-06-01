@@ -8,7 +8,6 @@ Docker Engine is a client-server application with these major components:
 [[pic/docker_engine.png]]  
 The CLI uses the Docker REST API to control or interact with the Docker daemon through scripting or direct CLI commands. Many other Docker applications use the underlying API and CLI.
 
-Ref: [[Ubuntu16-install-docker]]
 
 # Container VS VirtualMachine
 #### Containers  

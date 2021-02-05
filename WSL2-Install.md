@@ -8,6 +8,40 @@
    download http://aka.ms/wsl2kernelmsix64 and install  
 1. In powershell set default wsl version  
    `wsl --set-default-version 2`
+1. In M$ market install Ubuntu20
+
+### Install Ubuntu issue
+when start ubuntu shows the following error 0x80370114
+```
+Installing, this may take a few minutes...
+WslRegisterDistribution failed with error: 0x80370114
+Error: 0x80370114 ?????????????????
+
+ 
+
+Press any key to continue...
+```
+
+Solution...
+
+1. Open "Window Security" (windows 安全性)
+
+1. Open "App & Browser control" (應用程式與瀏覽器控制)
+
+1. Click "Exploit protection settings" at the bottom (惡意探索保護)
+
+1. Switch to "Program settings" tab (程式設定)
+
+1. Locate "C:\WINDOWS\System32\vmcompute.exe" in the list and expand it
+
+1. Click "Edit"
+
+1. Scroll down to "Code flow guard (CFG)" and uncheck "Override system settings"
+
+1. run Powershell with administrator execute command `net start vmcompute`
+
+Ref: https://github.com/microsoft/WSL/issues/4626#issuecomment-553416411
+
 ### Reference
 * [在 Windows 10 上安裝 Hyper-V](https://docs.microsoft.com/zh-tw/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
 * [Windows 10 上適用於 Linux 的 Windows 子系統安裝指南](https://docs.microsoft.com/zh-tw/windows/wsl/install-win10)

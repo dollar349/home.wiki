@@ -42,7 +42,7 @@ Solution...
 
 Ref: https://github.com/microsoft/WSL/issues/4626#issuecomment-553416411
 
-### Reference
+# Reference
 * [在 Windows 10 上安裝 Hyper-V](https://docs.microsoft.com/zh-tw/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
 * [Windows 10 上適用於 Linux 的 Windows 子系統安裝指南](https://docs.microsoft.com/zh-tw/windows/wsl/install-win10)
 * [在 Windows 10 環境上安裝 WSL 2](https://www.huanlintalk.com/2020/02/wsl-2-installation.html)
@@ -60,6 +60,12 @@ in windows power shell
 Get-ItemProperty Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Lxss\*\ DistributionName ` | Where-Object -Property DistributionName -eq ${Your Distro name} ` | Set-ItemProperty -Name DefaultUid -Value 1000
 ```
 https://askubuntu.com/questions/1283543/how-to-change-default-user-in-wsl-ubuntu-when-distro-not-installed-from-microsof
+
+# Run windows terminal as administrator with elevated admin permissions
+```
+```
+
+ref: https://blog.poychang.net/run-windows-terminal-as-administrator-with-elevated-admin-permissions/
 
 # NFS
 ```

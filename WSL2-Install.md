@@ -62,7 +62,9 @@ Get-ItemProperty Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentV
 https://askubuntu.com/questions/1283543/how-to-change-default-user-in-wsl-ubuntu-when-distro-not-installed-from-microsof
 
 # Run windows terminal as administrator with elevated admin permissions
-```
+1. Install gerardog/gsudo, run Powershell with administrator   
+```bash
+PowerShell -Command "Set-ExecutionPolicy RemoteSigned -scope Process; iwr -useb https://raw.githubusercontent.com/gerardog/gsudo/master/installgsudo.ps1 | iex"
 ```
 
 ref: https://blog.poychang.net/run-windows-terminal-as-administrator-with-elevated-admin-permissions/

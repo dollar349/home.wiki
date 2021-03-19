@@ -68,7 +68,7 @@ https://askubuntu.com/questions/1283543/how-to-change-default-user-in-wsl-ubuntu
    ```
 1. Edit `Windows terminal` setting.   
    Add the following object to "list" array  
-   ```
+   ```json
 		    {
 			    "guid": "{41c54bbd-c2c6-5271-96e7-009a87ff44bf}",
 			    "name": "Windows PowerShell Elevated",

@@ -66,7 +66,8 @@ https://askubuntu.com/questions/1283543/how-to-change-default-user-in-wsl-ubuntu
    ```bash
    PowerShell -Command "Set-ExecutionPolicy RemoteSigned -scope Process; iwr -useb https://raw.githubusercontent.com/gerardog/gsudo/master/installgsudo.ps1 | iex"
    ```
-1. Edit `Windows terminal` setting. add the following object to "list" array  
+1. Edit `Windows terminal` setting.   
+   Add the following object to "list" array  
    ```
 		    {
 			    "guid": "{41c54bbd-c2c6-5271-96e7-009a87ff44bf}",

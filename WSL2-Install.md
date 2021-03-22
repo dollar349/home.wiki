@@ -81,6 +81,15 @@ https://askubuntu.com/questions/1283543/how-to-change-default-user-in-wsl-ubuntu
 
 ref: https://blog.poychang.net/run-windows-terminal-as-administrator-with-elevated-admin-permissions/
 
+# startup service
+```
+#!/bin/bash
+
+sudo /etc/init.d/screen-cleanup start
+sudo service docker start
+sudo service ssh start
+```
+
 # NFS
 ```
 sudo apt-get install nfs-kernel-server nfs-common

@@ -62,23 +62,27 @@ Get-ItemProperty Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentV
 https://askubuntu.com/questions/1283543/how-to-change-default-user-in-wsl-ubuntu-when-distro-not-installed-from-microsof
 
 # Run windows terminal as administrator with elevated admin permissions
+1. Install Windows terminal from Windows Store
 1. Install gerardog/gsudo, run Powershell with administrator   
    ```bash
    PowerShell -Command "Set-ExecutionPolicy RemoteSigned -scope Process; iwr -useb https://raw.githubusercontent.com/gerardog/gsudo/master/installgsudo.ps1 | iex"
    ```
-1. Edit `Windows terminal` setting.   
+1. Edit `Windows terminal` setting.  (設定->開啟JSON)  
    Add the following object to "list" array  
    ```json
 		    {
-			    "guid": "{41c54bbd-c2c6-5271-96e7-009a87ff44bf}",
-			    "name": "Windows PowerShell Elevated",
-			    "commandline": "gsudo.exe powershell.exe",
+			    "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44b5}",
+			    "name": "Windows PowerShell administrator",
+			    "commandline": "sudo.exe powershell.exe",
 			    "hidden": false,
 			    "colorScheme": "One Half Dark",
 			    "icon" : "https://i.imgur.com/Giuj3FT.png"
 		    },
+   ```  
+   Change the `defaultProfile` to new guid  
    ```
-
+   "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44b5}",
+   ```
 ref: https://blog.poychang.net/run-windows-terminal-as-administrator-with-elevated-admin-permissions/
 
 # startup service

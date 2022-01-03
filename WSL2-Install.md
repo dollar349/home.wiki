@@ -5,6 +5,7 @@
    1. `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`  
    1. Reboot windows
 1. update kernel  
+   [下載 Linux 核心更新套件](https://docs.microsoft.com/zh-tw/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package)  
    download http://aka.ms/wsl2kernelmsix64 and install  
 1. In powershell set default wsl version  
    `wsl --set-default-version 2`

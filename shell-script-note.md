@@ -7,3 +7,6 @@
   ABSPATH=$(readlink -f "$BASH_SOURCE")
   SCRIPTPATH=$(dirname "$ABSPATH")
   ```
+# sed
+### 更換 aaa=後的資料
+`sed 's/aaa=.*/aaa=xxx/'`

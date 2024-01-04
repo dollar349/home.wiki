@@ -64,10 +64,11 @@ https://askubuntu.com/questions/1283543/how-to-change-default-user-in-wsl-ubuntu
 
 # Run windows terminal as administrator with elevated admin permissions
 1. Install Windows terminal from Windows Store
-1. Install gerardog/gsudo, run Powershell with administrator   
+1. Install gsudo, run Powershell with administrator   
    ```bash
-   PowerShell -Command "Set-ExecutionPolicy RemoteSigned -scope Process; iwr -useb https://raw.githubusercontent.com/gerardog/gsudo/master/installgsudo.ps1 | iex"
+   winget install gsudo
    ```
+   ref: [gsudo - 讓 Windows 也有 sudo 功能](https://www.kwchang0831.dev/dev-env/gsudo)
 1. Edit `Windows terminal` setting.  (設定->開啟JSON)  
    Add the following object to "list" array  
    ```json

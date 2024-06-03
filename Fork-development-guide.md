@@ -9,3 +9,11 @@ git clone ${FORK_REPO} temp_folder && cd temp_folder
 git add remote up ${ORG_REPO}
 git rebase up/master && git push
 ```
+# Rebase dev-branch before creating Merge-Request
+```bash
+git clone ${FORK_REPO} temp_folder -b ${dev-branch}
+git add remote up ${ORG_REPO}
+git rebase up/master 
+// If has conflict we need to fix it.
+git push
+```
